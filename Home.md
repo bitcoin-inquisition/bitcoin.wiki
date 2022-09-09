@@ -10,10 +10,10 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
 * 23.0
   * Setup:
     - [x] Disable mainnet, testnet ([#1](https://github.com/bitcoin-inquisition/bitcoin/pull/1))
-    - [ ] Support deployment activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2))
+    - [x] Support deployment activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2))
   * Soft forks:
     - [ ] ANYPREVOUT / BIP 118 -- https://github.com/ajtowns/bitcoin/commits/202205-anyprevout
-    - [ ] CHECKTEMPLATEVERIFY / BIP 119 -- https://github.com/ajtowns/bitcoin/commits/202205-inquis-ctv
+    - [ ] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
     - [ ] CAT, CHECKSIGFROMSTACK
     - [ ] OP_TX
     - [ ] OP_PUSH_ANNEX, annex definition
