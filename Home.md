@@ -3,14 +3,14 @@
 
 > "The Inquisition was a group of institutions within the Catholic Church whose aim was to combat heresy, conducting trials of suspected heretics." - https://en.wikipedia.org/wiki/Inquisition
 
-This is a fork of bitcoin with the goal of making it easy to do a deep investigation of the value of proposed consensus (and to a lesser extent, relay policy) changes. To do so, we disable support of non-controlled chains (ie, mainnet and testnet; only leaving support for regtest and signet), change the way activation works (TODO: document this in a BIP), and aggressively merge proposed changes. To keep things relatively simple, we base changes on released versions of Bitcoin Core.
+This is a fork of bitcoin with the goal of making it easy to do a deep investigation of the value of proposed consensus (and to a lesser extent, relay policy) changes. To do so, we disable support of non-controlled chains (ie, mainnet and testnet; only leaving support for regtest and signet), [[change the way activation works|Heretical-Deployments]], and aggressively merge proposed changes. To keep things relatively simple, we base changes on released versions of Bitcoin Core.
 
 # Status
 
 * 23.0
   * Setup:
     - [x] Disable mainnet, testnet ([#1](https://github.com/bitcoin-inquisition/bitcoin/pull/1))
-    - [x] Support deployment activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2))
+    - [x] Support deployment activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2)) - see [[Heretical-Deployments]]
   * Soft forks:
     - [ ] ANYPREVOUT / BIP 118 -- https://github.com/ajtowns/bitcoin/commits/202205-anyprevout
     - [ ] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
