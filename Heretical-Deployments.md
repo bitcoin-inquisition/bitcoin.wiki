@@ -91,3 +91,5 @@ In order to test a proposed soft fork that has been merged into the bitcoin inqu
  * use a signet whose miners are activating the soft fork (which can be observed by running `bitcoin-cli -signet getdeploymentinfo` after syncing)
 
 In the event that a soft fork is updated from version `A` to version `B`, users may want to recover any funds they have locked under the version `A` rules. In that case, they may observe that miners are deactivating version `A` by watching for the `DEACTIVATING` state via `getdeploymentinfo`, and will have 432 blocks in this state to recover their funds.
+
+In the event that you wish to disable a particular soft fork, despite it being active on the signet you're following, you can deactivate it by using the `-renounce` option; eg `bitcoind -renounce=checktemplateverify`.
