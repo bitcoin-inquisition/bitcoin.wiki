@@ -12,7 +12,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [x] Disable mainnet, testnet ([#1](https://github.com/bitcoin-inquisition/bitcoin/pull/1))
     - [x] Support deployment activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2)) - see [[Heretical-Deployments]]
   * Soft forks:
-    - [ ] ANYPREVOUT / BIP 118 -- https://github.com/ajtowns/bitcoin/commits/202205-anyprevout
+    - [ ] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
     - [ ] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
     - [ ] CAT, CHECKSIGFROMSTACK
     - [ ] OP_TX
