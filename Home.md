@@ -7,17 +7,30 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
 
 # Status
 
-* 23.0
+* 24.0
   * Setup:
-    - [x] Disable mainnet, testnet ([#1](https://github.com/bitcoin-inquisition/bitcoin/pull/1))
-    - [x] Support deployment activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2)) - see [[Heretical-Deployments]]
+    - [ ] [Released upstream](https://github.com/bitcoin/bitcoin/milestone/54)
+    - [ ] Disable mainnet, testnet
+    - [ ] Support [[Heretical-Deployments]] activation
   * Soft forks:
-    - [ ] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
-    - [ ] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
+    - [ ] ANYPREVOUT / BIP 118
+    - [ ] CHECKTEMPLATEVERIFY / BIP 119
     - [ ] CAT, CHECKSIGFROMSTACK
     - [ ] OP_TX
     - [ ] OP_PUSH_ANNEX, annex definition
     - [ ] SIGHASH_GROUP
+    - [ ] Great Consensus Cleanup
+  * Relay Policy:
+    - [ ] Always RBF
+    - [ ] Package relay
+
+* 23.0
+  * Setup:
+    - [x] Disable mainnet, testnet ([#1](https://github.com/bitcoin-inquisition/bitcoin/pull/1))
+    - [x] Support [[Heretical-Deployments]] activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2))
+  * Soft forks:
+    - [ ] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
+    - [X] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
 
 "Expect the unexpected!"
 
