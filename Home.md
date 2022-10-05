@@ -21,16 +21,18 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [ ] SIGHASH_GROUP
     - [ ] Great Consensus Cleanup
   * Relay Policy:
-    - [ ] Always RBF
+    - [ ] Full RBF
     - [ ] Package relay
 
 * 23.0
   * Setup:
     - [x] Disable mainnet, testnet ([#1](https://github.com/bitcoin-inquisition/bitcoin/pull/1))
     - [x] Support [[Heretical-Deployments]] activation ([#2](https://github.com/bitcoin-inquisition/bitcoin/pull/2))
+    - [x] Report script flags in getdeploymentinfo ([#5](https://github.com/bitcoin-inquisition/bitcoin/pull/5))
+    - [x] signet/miner updates ([#6](https://github.com/bitcoin-inquisition/bitcoin/pull/3)) ([#7](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
   * Soft forks:
     - [ ] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
-    - [X] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
+    - [x] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3)) ([#8](https://github.com/bitcoin-inquisition/bitcoin/pull/8))
 
 "Expect the unexpected!"
 
