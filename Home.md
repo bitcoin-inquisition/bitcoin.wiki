@@ -23,6 +23,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
   * Relay Policy:
     - [ ] Full RBF
     - [ ] Package relay
+    - [ ] Small transactions ([bitcoin#26265](https://github.com/bitcoin/bitcoin/pull/26265))
 
 * 23.0
   * Setup:
@@ -33,6 +34,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
   * Soft forks:
     - [ ] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
     - [x] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3)) ([#8](https://github.com/bitcoin-inquisition/bitcoin/pull/8))
+    - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
 
 "Expect the unexpected!"
 
