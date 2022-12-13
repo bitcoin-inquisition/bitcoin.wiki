@@ -23,7 +23,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
   * Relay Policy:
     - [ ] Full RBF
-    - [ ] Package relay
+    - [ ] Package relay [#11]
     - [ ] Small transactions ([bitcoin#26265](https://github.com/bitcoin/bitcoin/pull/26265))
 
 * 23.0
