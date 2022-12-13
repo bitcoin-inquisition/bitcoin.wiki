@@ -20,6 +20,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [ ] OP_PUSH_ANNEX, annex definition
     - [ ] SIGHASH_GROUP
     - [ ] Great Consensus Cleanup
+    - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
   * Relay Policy:
     - [ ] Full RBF
     - [ ] Package relay
@@ -32,9 +33,8 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [x] Report script flags in getdeploymentinfo ([#5](https://github.com/bitcoin-inquisition/bitcoin/pull/5))
     - [x] signet/miner updates ([#6](https://github.com/bitcoin-inquisition/bitcoin/pull/3)) ([#7](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
   * Soft forks:
-    - [ ] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
+    - [x] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
     - [x] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3)) ([#8](https://github.com/bitcoin-inquisition/bitcoin/pull/8))
-    - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
 
 "Expect the unexpected!"
 
