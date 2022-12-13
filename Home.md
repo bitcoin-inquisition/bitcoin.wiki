@@ -25,6 +25,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [ ] Full RBF
     - [ ] Package relay ([#11](https://github.com/bitcoin-inquisition/bitcoin/issues/11))
     - [ ] Small transactions ([bitcoin#26265](https://github.com/bitcoin/bitcoin/pull/26265))
+    - [ ] Ephemeral Anchors ([#12](https://github.com/bitcoin-inquisition/bitcoin/issues/12))
 
 * 23.0
   * Setup:
