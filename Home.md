@@ -9,18 +9,18 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
 
 * 24.0
   * Setup:
-    - [ ] [Released upstream](https://github.com/bitcoin/bitcoin/milestone/54)
-    - [ ] Disable mainnet, testnet
-    - [ ] Support [[Heretical-Deployments]] activation
+    - [x] [Released upstream](https://github.com/bitcoin/bitcoin/milestone/54)
+    - [x] Disable mainnet, testnet ([#13](https://github.com/bitcoin-inquisition/bitcoin/pull/13))
+    - [ ] Support [[Heretical-Deployments]] activation ([#16](https://github.com/bitcoin-inquisition/bitcoin/pull/16))
   * Soft forks:
-    - [ ] ANYPREVOUT / BIP 118
-    - [ ] CHECKTEMPLATEVERIFY / BIP 119
+    - [ ] ANYPREVOUT / BIP 118 ([#18](https://github.com/bitcoin-inquisition/bitcoin/pull/18))
+    - [ ] CHECKTEMPLATEVERIFY / BIP 119 ([#17](https://github.com/bitcoin-inquisition/bitcoin/pull/17))
+    - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
     - [ ] CAT, CHECKSIGFROMSTACK
     - [ ] OP_TX
     - [ ] OP_PUSH_ANNEX, annex definition
     - [ ] SIGHASH_GROUP
     - [ ] Great Consensus Cleanup
-    - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
   * Relay Policy:
     - [ ] Full RBF
     - [ ] Package relay ([#11](https://github.com/bitcoin-inquisition/bitcoin/issues/11))
