@@ -16,7 +16,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [x] ANYPREVOUT / BIP 118 ([#18](https://github.com/bitcoin-inquisition/bitcoin/pull/18))
     - [x] CHECKTEMPLATEVERIFY / BIP 119 ([#17](https://github.com/bitcoin-inquisition/bitcoin/pull/17))
     - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
-    - [ ] OP_VAULT ([#21])(https://github.com/bitcoin-inquisition/bitcoin/pull/21))
+    - [ ] OP_VAULT ([#21](https://github.com/bitcoin-inquisition/bitcoin/pull/21))
     - [ ] Annex data carrier ([#22](https://github.com/bitcoin-inquisition/bitcoin/pull/22))
   * Relay Policy:
     - [ ] Full RBF
