@@ -14,7 +14,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [x] Support [[Heretical-Deployments]] activation ([#16](https://github.com/bitcoin-inquisition/bitcoin/pull/16))
   * Soft forks:
     - [x] ANYPREVOUT / BIP 118 ([#18](https://github.com/bitcoin-inquisition/bitcoin/pull/18))
-    - [x] CHECKTEMPLATEVERIFY / BIP 119 ([#17](https://github.com/bitcoin-inquisition/bitcoin/pull/17))
+    - [x] CHECKTEMPLATEVERIFY / BIP 119 ([#17](https://github.com/bitcoin-inquisition/bitcoin/pull/17)) ([#25](https://github.com/bitcoin-inquisition/bitcoin/pull/25))
     - [ ] Annex ([#9](https://github.com/bitcoin-inquisition/bitcoin/pull/9))
     - [ ] OP_VAULT ([#21](https://github.com/bitcoin-inquisition/bitcoin/pull/21))
     - [ ] Annex data carrier ([#22](https://github.com/bitcoin-inquisition/bitcoin/pull/22))
@@ -31,7 +31,7 @@ This is a fork of bitcoin with the goal of making it easy to do a deep investiga
     - [x] Report script flags in getdeploymentinfo ([#5](https://github.com/bitcoin-inquisition/bitcoin/pull/5))
     - [x] signet/miner updates ([#6](https://github.com/bitcoin-inquisition/bitcoin/pull/3)) ([#7](https://github.com/bitcoin-inquisition/bitcoin/pull/3))
   * Soft forks:
-    - [x] ANYPREVOUT / BIP 118 -- ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
+    - [x] ANYPREVOUT / BIP 118 ([#4](https://github.com/bitcoin-inquisition/bitcoin/pull/4))
     - [x] CHECKTEMPLATEVERIFY / BIP 119 ([#3](https://github.com/bitcoin-inquisition/bitcoin/pull/3)) ([#8](https://github.com/bitcoin-inquisition/bitcoin/pull/8))
 
 "Expect the unexpected!"
