@@ -2,7 +2,7 @@
 
 Context for idea here: https://bitcoinops.org/en/topics/ephemeral-anchors/
 
-[Inquisition PR](https://github.com/bitcoin-inquisition/bitcoin/pull/23)
+Implementation: [#23](https://github.com/bitcoin-inquisition/bitcoin/pull/23)
 
 For first stage deployment, the plan is to deploy support for `OP_TRUE` outputs as a standard
 output type, and allow these outputs to be dust and still relayed. Unlike the proper
@@ -13,7 +13,7 @@ of Ephemeral Anchors logic can be pulled in.
 
 # Policy: Annex data support
 
-[Inquisition PR](https://github.com/bitcoin-inquisition/bitcoin/pull/22)
+Implementation: [#22](https://github.com/bitcoin-inquisition/bitcoin/pull/22)
 
 This is a strict subset of [Always Look On The Bright Side of the Annex](https://github.com/bitcoin-inquisition/bitcoin/pull/9) which allows up to 126 WU of data payload over a transaction, in standardness rules.
 This should allow for basic experimentation in specific use-cases, without allowing transaction malleability beyond
